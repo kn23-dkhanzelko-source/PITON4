@@ -1,0 +1,4 @@
+khanzelko/
+__pycache__/
+*.pyc
+.env
